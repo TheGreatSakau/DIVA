@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS 26 Liquid Glass (Unfocused): Multi-layer refractive specular rim + frosted translucent lens + top meniscus highlight -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. Soft Ambient Depth Shadow -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <solid android:color="#2E000000" />
+        </shape>
+    </item>
+
+    <!-- 2. Diagonal Specular Glass Rim (Signature Liquid Glass Light Refraction) -->
+    <item
+        android:left="0.5dp"
+        android:top="0.5dp"
+        android:right="0.5dp"
+        android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#D8FFFFFF"
+                android:centerColor="#28FFFFFF"
+                android:endColor="#8AD6F0FF" />
+        </shape>
+    </item>
+
+    <!-- 3. Translucent Smoky Glass Base (Ensures icon/text legibility over bright or dark video) -->
+    <item
+        android:left="2dp"
+        android:top="2dp"
+        android:right="2dp"
+        android:bottom="2.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <solid android:color="#460B101C" />
+        </shape>
+    </item>
+
+    <!-- 4. Frosted Translucent Glass Sheen -->
+    <item
+        android:left="2dp"
+        android:top="2dp"
+        android:right="2dp"
+        android:bottom="2.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#3AFFFFFF"
+                android:centerColor="#12FFFFFF"
+                android:endColor="#22BAE6FD" />
+        </shape>
+    </item>
+
+    <!-- 5. Top Curved Liquid Glass Meniscus Reflection -->
+    <item
+        android:left="6dp"
+        android:top="2.5dp"
+        android:right="6dp"
+        android:bottom="22dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#42FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+
+</layer-list>

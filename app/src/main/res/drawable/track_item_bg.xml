@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Borderless pop highlight on D-pad focus -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#34FFFFFF" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <!-- Active/selected row (unfocused) -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#1CFFFFFF" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <!-- Default unselected -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</selector>

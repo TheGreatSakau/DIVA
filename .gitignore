@@ -1,0 +1,33 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+captures/
+
+# Local secrets & SDK paths (NEVER commit)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.cxx/
+.externalNativeBuild/
+
+# Compiled binaries & signing keys
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.db
+*.db-journal
+*.tmp

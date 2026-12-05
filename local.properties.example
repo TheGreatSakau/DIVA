@@ -1,0 +1,4 @@
+# Copy this file to local.properties and fill in your local paths and TMDB v3 API key.
+# Free TMDB API keys are available at: https://www.themoviedb.org/settings/api
+sdk.dir=/path/to/Android/Sdk
+tmdb.api.keys=YOUR_TMDB_V3_API_KEY

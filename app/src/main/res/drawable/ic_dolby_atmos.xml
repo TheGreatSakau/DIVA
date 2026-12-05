@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="20dp"
+    android:viewportWidth="28"
+    android:viewportHeight="20">
+
+    <!-- Lighter soft-tone rounded Dolby double-D badge -->
+    <path
+        android:fillColor="#A6FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M2.8,0 H25.2 A2.8,2.8 0 0,1 28,2.8 V17.2 A2.8,2.8 0 0,1 25.2,20 H2.8 A2.8,2.8 0 0,1 0,17.2 V2.8 A2.8,2.8 0 0,1 2.8,0 Z M4,4 H6 A6,6 0 0,1 6,16 H4 Z M24,4 H22 A6,6 0 0,0 22,16 H24 Z" />
+
+</vector>

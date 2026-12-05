@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DIVA</string>
+    <string name="connect_server">Connect Server</string>
+    <string name="library">Movies</string>
+    <string name="continue_watching">Continue Watching</string>
+    <string name="all_movies">All Movies</string>
+    <string name="play">Play</string>
+    <string name="resume">Resume</string>
+    <string name="play_from_start">Restart</string>
+    <string name="cast">Top Cast</string>
+    <string name="search">Search</string>
+    <string name="scan_storage">Scan HDD</string>
+</resources>

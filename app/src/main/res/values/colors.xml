@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Cinema Theme Palette (Zero Yellow, Rich Solid Red CTAs) -->
+    <color name="bg_dark">#0B0B0F</color>             <!-- Deep Near-Black Background -->
+    <color name="bg_surface">#16161E</color>          <!-- Elevated Surface -->
+    <color name="bg_card">#16161E</color>             <!-- Media Card Surface -->
+    <color name="bg_card_focused">#22222E</color>     <!-- Elevated Focused Surface -->
+    <color name="abyss_glass">#E616161E</color>
+    <color name="abyss_glass_tint">#22222E</color>
+
+    <!-- Primary Accent: Rich Solid Red CTAs & Play -->
+    <color name="accent">#E50914</color>
+    <color name="accent_hover">#E50914</color>
+    <color name="accent_text">#FFFFFF</color>
+    <color name="accent_glow">#40E50914</color>
+
+    <!-- Highlights & Badges (Clean White / Neutral — Zero Yellow) -->
+    <color name="secondary_gold">#FFFFFF</color>
+    <color name="rating_gold">#FFFFFF</color>
+    <color name="accent_ice">#D4D4E0</color>
+
+    <!-- Pill Tabs & Buttons -->
+    <color name="pill_active_bg">#E50914</color>
+    <color name="pill_active_text">#FFFFFF</color>
+    <color name="pill_inactive_bg">#16161E</color>
+    <color name="pill_inactive_text">#A3A3B2</color>
+    <color name="pill_border">#262634</color>
+
+    <!-- Badges & Surfaces -->
+    <color name="badge_bg">#E622222E</color>
+    <color name="abyss_border">#262634</color>
+    <color name="abyss_border_light">#343446</color>
+    <color name="button_bg">#16161E</color>
+    <color name="button_stroke">#262634</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#FFFFFF</color>        <!-- Primary Text -->
+    <color name="text_secondary">#A3A3B2</color>      <!-- Secondary Text -->
+    <color name="text_muted">#7A7A8C</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

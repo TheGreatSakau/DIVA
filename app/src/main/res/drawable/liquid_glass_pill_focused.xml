@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS 26 Liquid Glass (Focused): Illuminated crystal-ice frosted lens with luminous specular bloom -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. Luminous Outer Specular Bloom -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <solid android:color="#40BAE6FD" />
+        </shape>
+    </item>
+
+    <!-- 2. High-Contrast Pure Specular Glass Rim -->
+    <item
+        android:left="1.5dp"
+        android:top="1.5dp"
+        android:right="1.5dp"
+        android:bottom="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#FFFFFFFF"
+                android:centerColor="#99E0F2FE"
+                android:endColor="#EEFFFFFF" />
+        </shape>
+    </item>
+
+    <!-- 3. Translucent Illuminated Frosted Crystal Core -->
+    <item
+        android:left="3dp"
+        android:top="3dp"
+        android:right="3dp"
+        android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#ECFFFFFF"
+                android:centerColor="#CCE8F5FF"
+                android:endColor="#DCE0F2FE" />
+        </shape>
+    </item>
+
+    <!-- 4. Curved Top Specular Glint -->
+    <item
+        android:left="7dp"
+        android:top="3.5dp"
+        android:right="7dp"
+        android:bottom="22dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#80FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+
+</layer-list>

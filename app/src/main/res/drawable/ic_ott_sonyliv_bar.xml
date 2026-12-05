@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="6dp"
+    android:viewportWidth="72"
+    android:viewportHeight="6">
+    <!-- Signature SonyLIV prism accent bar -->
+    <path android:pathData="M3,0 L69,0 C70.66,0 72,1.34 72,3 C72,4.66 70.66,6 69,6 L3,6 C1.34,6 0,4.66 0,3 C0,1.34 1.34,0 3,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="3"
+                android:endX="72"
+                android:endY="3"
+                android:type="linear">
+                <item android:color="#FF38BDF8" android:offset="0.0" />
+                <item android:color="#FFA855F7" android:offset="0.5" />
+                <item android:color="#FFF59E0B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

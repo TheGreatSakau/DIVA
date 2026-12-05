@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="44dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/track_item_bg"
+    android:focusable="true"
+    android:clickable="true">
+
+    <TextView
+        android:id="@+id/trackName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="English"
+        android:textColor="#90FFFFFF"
+        android:textSize="14.5sp"
+        android:textStyle="normal"
+        android:singleLine="true"
+        android:ellipsize="end" />
+
+    <TextView
+        android:id="@+id/trackChannelTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:paddingStart="5dp"
+        android:paddingEnd="5dp"
+        android:paddingTop="1.5dp"
+        android:paddingBottom="1.5dp"
+        android:background="@drawable/track_tag_bg"
+        android:text="5.1"
+        android:textColor="#B8FFFFFF"
+        android:textSize="10.5sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/trackAtmosTag"
+        android:layout_width="23dp"
+        android:layout_height="16.5dp"
+        android:layout_marginStart="5dp"
+        android:src="@drawable/ic_dolby_atmos"
+        android:scaleType="fitCenter"
+        android:contentDescription="Dolby Atmos"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/trackOriginalTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:paddingStart="5dp"
+        android:paddingEnd="5dp"
+        android:paddingTop="1.5dp"
+        android:paddingBottom="1.5dp"
+        android:background="@drawable/track_tag_original_bg"
+        android:text="Original"
+        android:textColor="@color/secondary_gold"
+        android:textSize="10.5sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+</LinearLayout>

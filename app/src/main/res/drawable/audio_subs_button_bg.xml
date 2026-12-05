@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Clean borderless elevated pill — pops on focus without border -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#F222222E" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FA2B2B3A" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#CC16161E" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</selector>

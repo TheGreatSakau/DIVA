@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Abyss Genre Filter Pill Item -->
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/btnGenreChip"
+    android:layout_width="wrap_content"
+    android:layout_height="28dp"
+    android:layout_marginEnd="8dp"
+    android:text="Action"
+    android:textSize="10sp"
+    android:textStyle="bold"
+    android:textColor="@color/pill_inactive_text"
+    android:background="@drawable/button_pill_inactive"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:focusable="true" />

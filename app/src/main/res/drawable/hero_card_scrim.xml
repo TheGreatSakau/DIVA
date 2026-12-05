@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Full-card smooth left feather: 100% solid #0B0B0F through 39%, velvet fade to transparent by 64% -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:startColor="#FF0B0B0F"
+                android:centerColor="#FF0B0B0F"
+                android:centerX="0.39"
+                android:endColor="#000B0B0F"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Subtle bottom vignette for dot indicator readability -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#780B0B0F"
+                android:centerColor="#140B0B0F"
+                android:endColor="#000B0B0F"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

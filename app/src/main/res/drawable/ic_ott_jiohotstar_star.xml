@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Radiant 4-point JioHotstar star with luminous blue-to-magenta glow -->
+    <path
+        android:pathData="M28,2 C29.4,18.5 37.5,26.6 54,28 C37.5,29.4 29.4,37.5 28,54 C26.6,37.5 18.5,29.4 2,28 C18.5,26.6 26.6,18.5 28,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="8"
+                android:startY="8"
+                android:endX="48"
+                android:endY="48"
+                android:type="linear">
+                <item android:color="#FF60A5FA" android:offset="0.0" />
+                <item android:color="#FFFFFFFF" android:offset="0.5" />
+                <item android:color="#FFF472B6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp inner white diamond sparkle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M28,15 C28.8,23.5 32.5,27.2 41,28 C32.5,28.8 28.8,32.5 28,41 C27.2,32.5 23.5,28.8 15,28 C23.5,27.2 27.2,23.5 28,15 Z" />
+</vector>

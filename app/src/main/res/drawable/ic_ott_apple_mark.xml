@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="28">
+    <!-- Crisp iconic Apple silhouette for Apple TV+ -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19.66,14.88 C19.63,11.65 22.3,10.09 22.42,10.01 C20.91,7.81 18.58,7.51 17.75,7.41 C15.79,7.21 13.89,8.58 12.89,8.58 C11.88,8.58 10.35,7.43 8.71,7.46 C6.59,7.49 4.61,8.72 3.53,10.63 C1.29,14.51 2.96,20.23 5.1,23.36 C6.17,24.9 7.42,26.62 9.07,26.56 C10.68,26.49 11.29,25.53 13.23,25.53 C15.16,25.53 15.73,26.56 17.41,26.52 C19.14,26.49 20.23,24.96 21.26,23.42 C22.5,21.63 23.0,19.87 23.02,19.78 C22.98,19.76 19.7,18.5 19.66,14.88 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16.47,5.28 C17.34,4.21 17.93,2.76 17.77,1.28 C16.51,1.33 14.95,2.12 14.05,3.17 C13.26,4.08 12.55,5.57 12.74,7.01 C14.15,7.12 15.59,6.32 16.47,5.28 Z" />
+</vector>

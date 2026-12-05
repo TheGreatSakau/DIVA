@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Abyss Jellyfin PC / Wi-Fi Streaming Dialog -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="480dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/badge_background"
+    android:padding="28dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Connect Windows PC / HDD"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stream movies from your PC over home Wi-Fi with 0% CPU loss (Direct Play)"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/editServerUrl"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="http://192.168.0.106:8080"
+        android:hint="http://192.168.0.106:8080"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_muted"
+        android:background="#FF22222E"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:inputType="textUri"
+        android:singleLine="true"
+        android:layout_marginTop="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="24dp">
+
+        <Button
+            android:id="@+id/btnCancelDialog"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Cancel"
+            android:textColor="@color/text_secondary"
+            android:background="@drawable/button_focus_selector"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginEnd="12dp"
+            android:focusable="true" />
+
+        <Button
+            android:id="@+id/btnSaveDialog"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="CONNECT &amp; SCAN"
+            android:textColor="@color/bg_dark"
+            android:textStyle="bold"
+            android:background="@drawable/button_abyss_play"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:focusable="true" />
+    </LinearLayout>
+
+</LinearLayout>
